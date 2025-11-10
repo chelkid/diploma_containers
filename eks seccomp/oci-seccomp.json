@@ -1,0 +1,30 @@
+{
+  "defaultAction": "SCMP_ACT_ERRNO",
+  "architectures": [
+    "SCMP_ARCH_X86_64"
+  ],
+  "syscalls": [
+    {
+      "names": [
+        "access", "arch_prctl", "brk", "capset",
+        "chdir", "close", "close_range", "dup2",
+        "execve", "exit_group", "fchdir", "fchown",
+        "fstat", "fstatfs", "getcwd", "getdents64",
+        "getegid", "geteuid", "getgid", "getrandom",
+        "getuid", "ioctl", "lseek", "mmap", "mount",
+        "mprotect", "munmap", "newfstatat", "openat",
+        "openat2", "pivot_root", "prctl", "pread64",
+        "prlimit64", "pselect6", "read", "rseq",
+        "rt_sigaction", "rt_sigprocmask", "seccomp",
+        "set_robust_list", "set_tid_address", "sethostname",
+        "setresgid", "setresuid", "setsid", "statfs",
+        "statx", "umask", "umount2", "write"
+      ],
+      "action": "SCMP_ACT_ALLOW",
+      "args": [],
+      "comment": "",
+      "includes": {},
+      "excludes": {}
+    }
+  ]
+}

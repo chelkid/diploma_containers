@@ -1,0 +1,2 @@
+docker build -t escape-test .
+docker run --rm -it --cap-add=SYS_MODULE escape-test
